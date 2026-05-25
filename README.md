@@ -29,6 +29,11 @@ Dorothy's files from `~/Downloads/oheema_D` have already been converted into `pu
 - `oheema-d-02.jpg`
 - `oheema-d-03.jpg`
 - `oheema-d-04.jpg`
+- `oheema-d-05.jpg`
+- `oheema-d-06.jpg`
+- `oheema-d-07.jpg`
+- `oheema-d-08.jpg`
+- `oheema-d-09.jpg`
 - `oheema-d-video.mp4`
 
 Edit `lib/reveal.ts` to update the letter, captions, or add more memories.

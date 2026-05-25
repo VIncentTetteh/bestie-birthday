@@ -224,8 +224,8 @@ export default function BirthdayExperience() {
         </div>
 
         <div className="memoryGrid">
-          {content.memories.map((memory) => (
-            <article className="memoryCard" key={`${memory.type}-${memory.title}`}>
+          {content.memories.map((memory, index) => (
+            <article className={`memoryCard ${index === 0 ? "featureMemory" : ""}`} key={`${memory.type}-${memory.title}`}>
               <MediaFrame memory={memory} />
               <div className="memoryText">
                 <h3>{memory.title}</h3>

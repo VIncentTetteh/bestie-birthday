@@ -63,6 +63,36 @@ const revealContent: RevealContent = {
       caption: "Grace, joy, and queen energy in one frame."
     },
     {
+      type: "photo",
+      src: "/media/oheema-d-05.jpg",
+      title: "Golden hour energy",
+      caption: "The kind of picture that deserves the spotlight."
+    },
+    {
+      type: "photo",
+      src: "/media/oheema-d-06.jpg",
+      title: "A sweet little moment",
+      caption: "Proof that even the simple memories matter."
+    },
+    {
+      type: "photo",
+      src: "/media/oheema-d-07.jpg",
+      title: "Main character glow",
+      caption: "Soft, beautiful, and completely Bestie."
+    },
+    {
+      type: "photo",
+      src: "/media/oheema-d-08.jpg",
+      title: "Joy kept close",
+      caption: "A memory with the kind of warmth you can feel."
+    },
+    {
+      type: "photo",
+      src: "/media/oheema-d-09.jpg",
+      title: "Always worth celebrating",
+      caption: "Because Oheema D deserves every good thing."
+    },
+    {
       type: "video",
       src: "/media/oheema-d-video.mp4",
       title: "One for the replay",
